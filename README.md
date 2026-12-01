@@ -1,6 +1,6 @@
 # DriftSense: AI-Powered Navigation-Error Recovery for Wafer Inspection
 
-**Team FALCONS** · Chennai Institute of Technology · IESA DeepTech Hackathon 2026 (Problem Statement 02)
+**Team FALCONS** · Chennai Institute of Technology · SEMICON INDIA 2026 (Problem Statement 02 - APPLIED MATERIALS)
 
 DriftSense finds a known high-zoom **reference pattern** inside a wider, low-zoom **search image** of a semiconductor wafer and returns the pattern's center `(x, y)` in search-image pixels. It does this with a small learned **Siamese cross-correlation network** (SiamFC-style) instead of classical pixel template matching. A wafer inspection tool whose stage has drifted can use that coordinate to re-localize without a full re-alignment cycle.
 
